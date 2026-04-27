@@ -1,0 +1,33 @@
+.header {
+     .content {
+        padding-top: 79px;
+        padding-bottom: 79px;
+}
+}
+
+.main-menu {
+       .menu-links {
+         display: flex;
+         gap: 42px;
+
+
+        a {
+          text-decoration: none;
+          letter-spacing: 10%;
+          text-transform: uppercase;
+          color: $black;
+              
+            
+          &.active {
+            color: $blue;
+            pointer-events: none;
+        }
+          
+          &:hover {
+          text-decoration: underline;
+        }
+     }
+   }
+}
+    
+    

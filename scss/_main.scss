@@ -1,0 +1,112 @@
+.hero {
+     .title {
+        font-weight: $fw-medium;
+        font-size: 48px;
+        color: $black;
+        margin-bottom: 60px;
+   }
+
+     .content {
+       padding-bottom: 141px;
+    }
+
+     .description {
+        width: 48%;
+        line-height: $line-height-main;
+        margin-bottom: 65px;
+   }
+     .cta {
+        border: none;
+        padding: 24px 68px;
+        background-color: $blue;
+        letter-spacing: 10%;
+        text-transform: uppercase;
+        color: $white;
+        cursor: pointer;
+        }
+}
+
+.about {
+      .content {
+          padding: 112px 0 100px;
+          @include flex-column-center;
+   }
+
+      .title {
+        width: $text-block-width;
+        margin-bottom: 50px;
+        font-weight: $fw-medium;
+        font-size: 32px;
+        color: $black;
+   }
+
+      .description {
+        width: $text-block-width;
+        line-height: $line-height-main;
+   }
+}
+
+.projects {
+         .content {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: $section-space 0;
+          
+    }
+        .project {
+          width: 141px;
+          position: relative;
+          padding-left: 70px;
+   
+
+          .logo {
+          position: absolute;
+          left: 0;
+       }
+
+          .title {
+               color: $white;
+               font-weight: $fw-medium;
+               font-size: 21px;
+               margin-bottom: 5px;
+               padding-bottom: 4px;
+        }
+
+                .description {
+               color: $white;
+               padding-bottom: 4px;
+        } 
+    }
+
+}
+
+.video {
+     .content {
+        padding: $section-space 0;
+        @include flex-column-center;
+   }
+
+      .title {
+        width: $text-block-width;
+        margin-bottom: 50px;
+        color: $black;
+    }
+
+      .description {
+        width: $text-block-width;
+        margin-bottom: 57px;
+        line-height: $line-height-main;
+   }
+
+      .video-player {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+   
+         .play-button {
+         position: absolute; 
+        }
+    }
+}

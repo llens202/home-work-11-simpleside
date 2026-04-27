@@ -1,0 +1,51 @@
+.content {
+    margin-left: auto;
+    margin-right: auto;
+    width: 1110px;
+}
+
+
+@media (max-width:  1200px) {
+    .content {
+        width: 960px;
+    }
+    
+}
+
+
+@media (max-width:  1024px) {
+    .content {
+        width: 768px;
+    }
+    
+}
+
+@media (max-width:  792px) {
+    .content {
+        width: 100%;
+    }
+}
+
+.header {
+    background-color: $light-gray;
+}
+
+.hero {
+    background-color: $light-gray;
+}
+
+.about {
+    background-color: $Off-white ;
+}
+
+.projects {
+    background-color: $blue;
+}
+
+.video {
+    background-color: $light-gray;
+}
+ 
+.footer {
+    background-color: $blue;
+}
