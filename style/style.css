@@ -1,0 +1,279 @@
+* * {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+ul {
+  list-style: none;
+}
+
+.content {
+  margin-left: auto;
+  margin-right: auto;
+  width: 1110px;
+}
+@media (max-width: 1200px) {
+  .content {
+    width: 960px;
+  }
+}
+@media (max-width: 1024px) {
+  .content {
+    width: 768px;
+  }
+}
+@media (max-width: 792px) {
+  .content {
+    width: 100%;
+  }
+}
+
+.header {
+  background-color: #eeeff1;
+}
+
+.hero {
+  background-color: #eeeff1;
+}
+
+.about {
+  background-color: #f9f9f9;
+}
+
+.projects {
+  background-color: #34547a;
+}
+
+.video {
+  background-color: #eeeff1;
+}
+
+.footer {
+  background-color: #34547a;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  color: #727272;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.header .content {
+  padding-top: 79px;
+  padding-bottom: 79px;
+}
+
+.main-menu .menu-links {
+  display: flex;
+  gap: 42px;
+}
+.main-menu .menu-links a {
+  text-decoration: none;
+  letter-spacing: 10%;
+  text-transform: uppercase;
+  color: #000;
+}
+.main-menu .menu-links a.active {
+  color: #34547a;
+  pointer-events: none;
+}
+.main-menu .menu-links a:hover {
+  text-decoration: underline;
+}
+
+.hero .title {
+  font-weight: 500;
+  font-size: 48px;
+  color: #000;
+  margin-bottom: 60px;
+}
+.hero .content {
+  padding-bottom: 141px;
+}
+.hero .description {
+  width: 48%;
+  line-height: 164%;
+  margin-bottom: 65px;
+}
+.hero .cta {
+  border: none;
+  padding: 24px 68px;
+  background-color: #34547a;
+  letter-spacing: 10%;
+  text-transform: uppercase;
+  color: white;
+  cursor: pointer;
+}
+
+.about .content {
+  padding: 112px 0 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.about .title {
+  width: 540px;
+  margin-bottom: 50px;
+  font-weight: 500;
+  font-size: 32px;
+  color: #000;
+}
+.about .description {
+  width: 540px;
+  line-height: 164%;
+}
+
+.projects .content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 100px 0;
+}
+.projects .project {
+  width: 141px;
+  position: relative;
+  padding-left: 70px;
+}
+.projects .project .logo {
+  position: absolute;
+  left: 0;
+}
+.projects .project .title {
+  color: white;
+  font-weight: 500;
+  font-size: 21px;
+  margin-bottom: 5px;
+  padding-bottom: 4px;
+}
+.projects .project .description {
+  color: white;
+  padding-bottom: 4px;
+}
+
+.video .content {
+  padding: 100px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.video .title {
+  width: 540px;
+  margin-bottom: 50px;
+  color: #000;
+}
+.video .description {
+  width: 540px;
+  margin-bottom: 57px;
+  line-height: 164%;
+}
+.video .video-player {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.video .video-player .play-button {
+  position: absolute;
+}
+
+.footer .content {
+  padding: 50px 0;
+}
+.footer .autor {
+  padding-bottom: 20px;
+  font-weight: 500;
+  font-size: 21px;
+  line-height: 100%;
+  color: white;
+}
+.footer .copyright {
+  font-size: 13px;
+  line-height: 164%;
+  color: white;
+}
+
+@media (max-width: 1200px) {
+  .video .video-player .video-preview {
+    width: 100%;
+  }
+}
+@media (max-width: 1024px) {
+  .header .content {
+    padding: 39.5px 0;
+  }
+  .hero .content {
+    padding: 25px 0 70px;
+  }
+  .about .content {
+    padding: 61px 0 50px;
+  }
+  .video .content {
+    padding-top: 50px 0;
+  }
+  .projects .content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    column-gap: 70px;
+    justify-content: space-around;
+    padding: 50px 0;
+  }
+  .projects .project {
+    max-width: 150px;
+  }
+}
+@media (max-width: 792px) {
+  body {
+    font-size: 14px;
+  }
+  .content {
+    padding: 0 10px;
+  }
+  .main-menu .menu-links {
+    flex-direction: column;
+    gap: 32px;
+  }
+  .hero .title {
+    font-size: 35px;
+    margin-bottom: 40px;
+  }
+  .hero .description {
+    width: 80%;
+    margin-bottom: 50px;
+  }
+  .about .title, .video .title {
+    width: 100%;
+    font-size: 25px;
+    margin-bottom: 30px;
+  }
+  .about .description, .video .description {
+    width: 100%;
+  }
+  .projects .content {
+    column-gap: 72px;
+    justify-content: space-around;
+  }
+}
+@media (max-width: 400px) {
+  .projects .content {
+    column-gap: 25px;
+  }
+  .video .content {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+  .video .description {
+    margin-bottom: 30px;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */
